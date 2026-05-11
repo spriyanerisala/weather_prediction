@@ -33,7 +33,7 @@ const WeatherForm = () => {
     try {
 
       const res = await axios.post(
-        `${import.meta.env.VITE_BACKEND_URL/predict}`,
+        `${import.meta.env.VITE_BACKEND_URL}/predict`,
         {
           humidity: Number(form.humidity),
           wind_speed: Number(form.wind_speed),
